@@ -8,7 +8,7 @@
 
 | Version | Repository | Status |
 |---|---|---|
-| v2.1 | [portfolio-v2.0](https://github.com/aneekpakhira/portfolio-v2.1) | Previous version |
+| v2.1 | [portfolio-v2.1](https://github.com/aneekpakhira/portfolio-v2.1) | Previous version |
 | v2.2 | [portfolio-v2.2](https://github.com/aneekpakhira/portfolio-v2.2) | Latest version |
 
 ## 👨‍💻 About
